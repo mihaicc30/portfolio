@@ -20,7 +20,7 @@
       </nav>
 
       <button
-        class="sm:hidden mono text-sm text-inksoft"
+        class="sm:hidden mono text-sm text-inksoft cursor-pointer"
         :aria-expanded="open"
         aria-label="Toggle menu"
         @click="open = !open">

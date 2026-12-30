@@ -1,7 +1,7 @@
 <template>
   <section
     id="top"
-    class="max-w-content mx-auto px-6 pt-20 pb-24 sm:pt-28 sm:pb-32">
+    class="max-w-content mx-auto px-6 pt-20 pb-24 sm:pt-28 sm:pb-32 cursor-pointer">
     <p class="rise mono text-sm text-accent">// mihai culea — software engineer</p>
 
     <h1

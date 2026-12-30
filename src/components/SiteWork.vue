@@ -125,7 +125,7 @@
           <span>{{ viewing.name }}</span>
           <button
             type="button"
-            class="px-2 py-1 rounded-sm hover:bg-paper/15 transition-colors"
+            class="px-2 py-1 rounded-sm hover:bg-paper/15 transition-colors cursor-pointer"
             @click="close">
             close ✕
           </button>

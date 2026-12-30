@@ -111,7 +111,7 @@
           <button
             type="submit"
             :disabled="status === 'sending'"
-            class="self-start flex items-center gap-2.5 px-5 py-3 bg-ink text-paper rounded-sm text-sm font-medium hover:bg-accent transition-colors disabled:bg-accent">
+            class="self-start flex items-center gap-2.5 px-5 py-3 bg-ink text-paper rounded-sm text-sm font-medium hover:bg-accent transition-colors disabled:bg-accent cursor-pointer disabled:cursor-wait">
             <span
               v-if="status === 'sending'"
               class="spinner"
