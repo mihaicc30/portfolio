@@ -1,4 +1,5 @@
 <template>
+  <BackgroundShapes />
   <SiteHeader />
   <main>
     <SiteHero />
@@ -19,6 +20,7 @@ import SiteWork from './components/SiteWork.vue'
 import SiteContact from './components/SiteContact.vue'
 import SiteFooter from './components/SiteFooter.vue'
 import MouseTrail from './components/MouseTrail.vue'
+import BackgroundShapes from './components/BackgroundShapes.vue'
 
 export default defineComponent({
   components: {
@@ -29,6 +31,7 @@ export default defineComponent({
     SiteContact,
     SiteFooter,
     MouseTrail,
+    BackgroundShapes,
   },
 })
 </script>
