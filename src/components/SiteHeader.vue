@@ -12,6 +12,8 @@
           v-for="link in links"
           :key="link.href"
           :href="link.href"
+          :target="link.external ? '_blank' : undefined"
+          :rel="link.external ? 'noreferrer' : undefined"
           class="text-inksoft hover:text-ink transition-colors">
           ~/{{ link.label }}
         </a>
@@ -33,6 +35,8 @@
         v-for="link in links"
         :key="link.href"
         :href="link.href"
+        :target="link.external ? '_blank' : undefined"
+        :rel="link.external ? 'noreferrer' : undefined"
         class="py-2 text-inksoft hover:text-ink transition-colors"
         @click="open = false">
         ~/{{ link.label }}
@@ -52,6 +56,7 @@ export default defineComponent({
         { href: '#about', label: 'about' },
         { href: '#work', label: 'work' },
         { href: '#contact', label: 'contact' },
+        { href: '/assets/CV Mihai Culea.pdf', label: 'cv', external: true },
       ],
     }
   },

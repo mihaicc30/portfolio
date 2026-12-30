@@ -7,7 +7,8 @@
     <h1
       class="rise font-display font-semibold text-[clamp(2.2rem,6vw,3.75rem)] leading-[1.1] mt-5 max-w-[18ch]"
       style="animation-delay: 0.08s">
-      Full-stack engineer. I ship products and keep them running.
+      Full-stack engineer.<br />
+      I ship products and keep them running.
     </h1>
 
     <p
@@ -27,9 +28,10 @@
       </a>
       <a
         href="/assets/CV Mihai Culea.pdf"
-        download
+        target="_blank"
+        rel="noreferrer"
         class="px-5 py-3 border border-line rounded-sm text-sm font-medium hover:border-ink transition-colors">
-        Download CV
+        View CV
       </a>
       <a
         href="https://github.com/mihaicc30"

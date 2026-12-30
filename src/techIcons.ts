@@ -21,6 +21,9 @@ const techIcons: Record<string, string> = {
   Pygame: '/assets/Icons/PYGAME.png',
   Cordova: '/assets/Icons/Cordova.png',
   Electron: '/assets/Icons/Electron.png',
+  Integrations: '/assets/Icons/Integrations.png',
+  Sage: '/assets/Icons/Sage.png',
+  JustEat: '/assets/Icons/JustEat.png',
 }
 
 export default techIcons

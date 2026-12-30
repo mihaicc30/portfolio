@@ -7,6 +7,7 @@
     <SiteContact />
   </main>
   <SiteFooter />
+  <MouseTrail />
 </template>
 
 <script lang="ts">
@@ -17,6 +18,7 @@ import SiteAbout from './components/SiteAbout.vue'
 import SiteWork from './components/SiteWork.vue'
 import SiteContact from './components/SiteContact.vue'
 import SiteFooter from './components/SiteFooter.vue'
+import MouseTrail from './components/MouseTrail.vue'
 
 export default defineComponent({
   components: {
@@ -26,6 +28,7 @@ export default defineComponent({
     SiteWork,
     SiteContact,
     SiteFooter,
+    MouseTrail,
   },
 })
 </script>

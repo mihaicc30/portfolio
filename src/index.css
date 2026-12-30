@@ -60,6 +60,11 @@
   }
 }
 
+/* Lock page scroll while a modal dialog is open. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 ::selection {
   background: var(--accent);
   color: var(--paper);

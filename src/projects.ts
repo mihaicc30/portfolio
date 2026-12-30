@@ -10,15 +10,30 @@ export interface Project {
   img: string
   stack: string[]
   links?: ProjectLink[]
+  /** Shown full width with a flagship banner. */
+  featured?: boolean
 }
 
 const projects: Project[] = [
   {
-    name: 'Point of Sale App v2',
+    name: 'Point of Sale App v3',
+    featured: true,
     description:
-      'Second-generation POS rebuilt on Vue and Node, with real-time order sync over WebSocket and a MySQL backend.',
-    img: '/assets/ProjectSS/EposV2.JPG',
-    stack: ['Vue', 'JavaScript', 'Tailwind', 'Node.js', 'MySQL', 'WebSocket'],
+      'Third-generation POS rebuilt on Vue and Node, with real-time order sync over WebSocket and a MySQL database.',
+    img: '/assets/ProjectSS/EposV3.JPG',
+    stack: [
+      'Vue',
+      'JavaScript',
+      'Tailwind',
+      'Node.js',
+      'MySQL',
+      'WebSocket',
+      'Stripe',
+      'Electron',
+      'Integrations',
+      'Sage',
+      'JustEat',
+    ],
     links: [
       { label: 'Office', url: 'https://demovenue.fimiar.co.uk/office' },
       { label: 'Till App', url: 'https://demovenue.fimiar.co.uk/app' },
