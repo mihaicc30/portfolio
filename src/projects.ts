@@ -1,4 +1,18 @@
-const projects = [
+export interface ProjectLink {
+  label: string
+  url: string
+  description?: string
+}
+
+export interface Project {
+  name: string
+  description: string
+  img: string
+  stack: string[]
+  links?: ProjectLink[]
+}
+
+const projects: Project[] = [
   {
     name: 'Point of Sale App v2',
     description:
@@ -6,9 +20,9 @@ const projects = [
     img: '/assets/ProjectSS/EposV2.JPG',
     stack: ['Vue', 'JavaScript', 'Tailwind', 'Node.js', 'MySQL', 'WebSocket'],
     links: [
-      { label: 'Office', url: 'https://demo.fimiar.co.uk/office' },
-      { label: 'Till App', url: 'https://demo.fimiar.co.uk/app' },
-      { label: 'Mobile Till App', url: 'https://demo.fimiar.co.uk/mini' },
+      { label: 'Office', url: 'https://demovenue.fimiar.co.uk/office' },
+      { label: 'Till App', url: 'https://demovenue.fimiar.co.uk/app' },
+      { label: 'Mobile Till App', url: 'https://demovenue.fimiar.co.uk/mini' },
       { label: 'Video Demo', url: 'https://youtu.be/hbuLIfZNyEI' },
     ],
   },
@@ -18,10 +32,10 @@ const projects = [
       'Table and event booking system that pairs with the EPOS point-of-sale, managing reservations, availability and customer details.',
     img: '/assets/ProjectSS/EposBookings.png',
     links: [
-      { label: 'Customer Portal', url: 'https://qr.fimiar.co.uk/' },
+      { label: 'Customer Portal', url: 'https://demoqr.fimiar.co.uk/' },
       {
         label: 'Bookings Management',
-        url: 'https://qr.fimiar.co.uk/management/blackthorn-hospitality-group/the-tipsy-badger-1',
+        url: 'https://demoqr.fimiar.co.uk/management/blackthorn-hospitality-group/the-tipsy-badger-1',
       },
       { label: 'Video Demo', url: 'https://youtu.be/lYlcMLOGhjU' },
     ],

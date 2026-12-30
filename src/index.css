@@ -1,5 +1,18 @@
 @import "tailwindcss";
-@config "../tailwind.config.js";
+
+@theme inline {
+  --font-display: "Space Grotesk", Inter, sans-serif;
+  --font-body: Inter, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-inksoft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accenttint: var(--accent-tint);
+  --container-content: 1080px;
+}
 
 :root {
   --paper: #f4f5f2;

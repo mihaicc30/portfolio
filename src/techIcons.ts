@@ -1,4 +1,4 @@
-const techIcons = {
+const techIcons: Record<string, string> = {
   JavaScript: '/assets/Icons/JS.png',
   TypeScript: '/assets/Icons/TS.png',
   React: '/assets/Icons/RE.png',
@@ -10,7 +10,6 @@ const techIcons = {
   Python: '/assets/Icons/PYT.png',
   CodeIgniter: '/assets/Icons/CI.png',
   Laravel: '/assets/Icons/LARA.png',
-  'PHP / Laravel': '/assets/Icons/LARA.png',
   MySQL: '/assets/Icons/MYSQL.png',
   MongoDB: '/assets/Icons/MONGO.png',
   Firebase: '/assets/Icons/FB.png',
@@ -20,6 +19,8 @@ const techIcons = {
   Android: '/assets/Icons/Android.png',
   iOS: '/assets/Icons/IOS.png',
   Pygame: '/assets/Icons/PYGAME.png',
+  Cordova: '/assets/Icons/Cordova.png',
+  Electron: '/assets/Icons/Electron.png',
 }
 
 export default techIcons
